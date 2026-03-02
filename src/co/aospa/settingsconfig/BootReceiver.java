@@ -15,7 +15,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.settingsconfig;
+package co.aospa.settingsconfig;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
